@@ -22,7 +22,7 @@ hotfix -> Master
 
 
 
-GIT REMINDER:
+## Git Refresher:
 
 The basic unit of work in Git is known as a commit. A commit acts as a sort of "save point." Like save points, you can return to any commit at any time. If you messed up, you can revert back to the last commit with "git reset".
 
